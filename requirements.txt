@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+sentence-transformers
+qdrant-client==1.17.1
+numpy
+umap-learn==0.5.12
+openai
